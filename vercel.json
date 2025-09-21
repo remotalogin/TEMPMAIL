@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "api/inbox/create.js": {
+      "runtime": "nodejs18.x"
+    },
+    "api/inbox/index.js": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    }
+  ]
+}
